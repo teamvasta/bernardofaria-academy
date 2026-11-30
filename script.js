@@ -22,14 +22,14 @@ document.addEventListener('DOMContentLoaded', () => {
     bar.className = 'promo-announce' + (LINK ? ' promo-announce--link' : '');
     bar.innerHTML =
       '<span class="promo-announce__row">' +
-        '<span class="promo-announce__tag">Black Friday</span>' +
+        '<span class="promo-announce__tag">Cyber Monday</span>' +
         '<span class="promo-announce__text"><span class="promo-announce__desk">Membership Special: </span>' +
         '<strong>$99 First Month</strong><span class="promo-announce__sep">&middot;</span>' +
         '<span class="promo-announce__desk">100% </span>Risk-Free</span>' +
       '</span>' +
       '<span class="promo-announce__row">' +
         '<span class="promo-announce__sep promo-announce__desk">&middot;</span>' +
-        '<span class="promo-announce__ends">Ends Cyber Monday</span>' +
+        '<span class="promo-announce__ends">Ends Tonight</span>' +
         (LINK ? '<span class="promo-announce__sep">&middot;</span><span class="promo-announce__cta">See details &rarr;</span>' : '') +
       '</span>';
 
@@ -51,9 +51,9 @@ document.addEventListener('DOMContentLoaded', () => {
       '.promo-announce__sep{opacity:.6;margin:0 8px}' +
       '.promo-announce__ends{font-weight:700}' +
       '.promo-announce__cta{font-weight:800;text-decoration:underline;text-underline-offset:3px}' +
-      '.promo-announce,.promo-announce:visited,.promo-announce:hover{background:var(--gold);color:var(--black)}' +
-      '.promo-announce--link:hover{background:var(--gold-light)}' +
-      '.promo-announce__tag{background:var(--black);color:var(--gold)}' +
+      '.promo-announce,.promo-announce:visited,.promo-announce:hover{background:#000000;color:#ffffff}' +
+      '.promo-announce--link:hover{background:#1a1a1a}' +
+      '.promo-announce__tag{background:#C81CF8;color:#ffffff}' +
       /* Phones: two tight rows, shorter wording */
       '@media (max-width:600px){.promo-announce{flex-direction:column;font-size:0.72rem;gap:5px;padding:8px 10px;letter-spacing:.5px}' +
       '.promo-announce__desk{display:none}.promo-announce__tag{padding:3px 7px;margin-right:8px;letter-spacing:1.5px}' +
